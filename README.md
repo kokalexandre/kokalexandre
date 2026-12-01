@@ -11,6 +11,6 @@ I’m currently working on diffusion models.
 - [**Hi! PARIS 2025**](https://github.com/kokalexandre/hi-paris-2025) — 🏆 _2nd / 80+ teams, Hi!ckathon 2025_: ML pipeline for the PISA dataset (training/inference on SLURM).
 - **NExUS** — 🏆 _1st / 30+ teams, NASA Space Apps Challenge 2025_: Exoplanet explorer + new observation submission + real-time transit probability estimates.
 - **ICARUS** — 🏆 _2nd / 30+ teams, Drone Defense Hackathon (Adopt AI Summit)_: Context-aware smart mine for drone defence.
-- [**Diffusion models from scratch**](https://github.com/kokalexandre/diffusion-models-from-scratch) — (in progress): Comparison between DDPM and DDIM.
+- [**Diffusion models from scratch**](https://github.com/kokalexandre/diffusion-models-from-scratch) — (in progress): DDPM vs DDIM comparison + research project on a DDIM sampler with Kalman-filter memory.
 
 If you don’t see a project on my GitHub yet, it will be available soon.
